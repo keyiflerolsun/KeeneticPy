@@ -201,7 +201,7 @@ print(mask2cidr("255.255.255.0"))    # 24
 ## 🌐 Urheberrecht und Lizenz
 
 * *Copyright (C) 2023 - 2026 by* [keyiflerolsun](https://github.com/keyiflerolsun) ❤️️
-* Lizenziert unter den Bedingungen der [GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007](https://github.com/keyiflerolsun/KeeneticPy/blob/main/LICENSE).
+* Lizenziert unter den Bedingungen der [GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007](https://github.com/keyiflerolsun/KeeneticPy/blob/master/LICENSE).
 
 ## ♻️ Kontakt
 
